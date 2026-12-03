@@ -58,7 +58,7 @@
   "project": {
     "slug": "india-air-quality",
     "name": "India Air Quality API",
-    "repo": "",
+    "repo": "https://github.com/shrinivas-sn/india-air-quality-api",
     "portal": "https://india-air-quality-api.vercel.app",
     "sourceName": "Central Pollution Control Board (CPCB), MoEFCC via Open Government Data (OGD) Platform India (data.gov.in)",
     "sourceUrl": "https://data.gov.in/resource/real-time-air-quality-index-various-locations",

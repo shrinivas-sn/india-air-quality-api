@@ -4,7 +4,7 @@
   "name": "India Air Quality API",
   "one_liner": "Free, keyless REST API for CPCB/SPCB continuous air quality stations in India with computed National AQI and hourly history.",
   "category": "Environment",
-  "repo": null,
+  "repo": "https://github.com/shrinivas-sn/india-air-quality-api",
   "source": {
     "name": "Central Pollution Control Board (CPCB), MoEFCC via Open Government Data (OGD) Platform India (data.gov.in)",
     "url": "https://data.gov.in/resource/real-time-air-quality-index-various-locations",
