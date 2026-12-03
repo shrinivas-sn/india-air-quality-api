@@ -435,6 +435,23 @@ h3 {
   margin-top: 18px;
 }
 
+.guide-article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.guide-header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.guide-crumb {
+  margin: 0 0 8px;
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+}
+
 .about-updated {
   color: var(--ink-muted);
   font-size: 0.86rem;
@@ -458,6 +475,10 @@ h3 {
   font-weight: 500;
 }
 
+.contact-topic-btn:hover {
+  border-color: var(--accent);
+}
+
 .contact-topic-btn.active {
   background: var(--ink);
   color: #ffffff;
@@ -469,6 +490,18 @@ h3 {
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 16px;
+}
+
+.contact-when {
+  margin: 0 0 6px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.contact-fields {
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
 }
 
 .contact-actions {
@@ -487,6 +520,24 @@ h3 {
   border-radius: 6px;
   text-decoration: none;
   font-weight: 600;
+}
+
+.contact-primary-btn:hover {
+  opacity: 0.92;
+  text-decoration: none;
+}
+
+.contact-fallback {
+  margin: 6px 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.contact-topic-btn:focus-visible,
+.contact-primary-btn:focus-visible,
+.site-footer a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .inline-error {
