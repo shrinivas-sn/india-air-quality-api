@@ -113,11 +113,10 @@ export function createAqiService(options = {}) {
         );
       }
       if (city && !cities.some((c) => c.toLowerCase() === city.trim().toLowerCase())) {
-        const preview = cities.slice(0, 40).join(", ");
         throw new ApiError(
           404,
           "NOT_FOUND",
-          `Unknown city '${city}'. Valid cities include: ${preview}${cities.length > 40 ? ` (and ${cities.length - 40} more)` : ""}`
+          `Unknown city '${city}'. Valid cities: ${cities.join(", ")}`
         );
       }
     }
