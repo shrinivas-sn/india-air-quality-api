@@ -2,8 +2,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import pg from "pg";
+import { attachDatabasePool } from "@vercel/functions";
 import { NAQI_CATEGORIES } from "../../ingest/naqi.js";
 import { createMemoryStore, createPostgresStore } from "../../ingest/store.js";
+import { createPgPoolConfig } from "./env.js";
 
 const MAX_HISTORY_DAYS = 31;
 const MAX_QUERY_LEN = 200;
@@ -91,14 +93,14 @@ export function createAqiService(options = {}) {
   let pool = null;
   if (!store) {
     if (process.env.DATABASE_URL) {
-      pool = new pg.Pool({
-        connectionString: process.env.DATABASE_URL,
-        ssl:
-          process.env.DATABASE_URL.includes("localhost") ||
-          process.env.DATABASE_URL.includes("127.0.0.1")
-            ? false
-            : { rejectUnauthorized: false },
-      });
+      pool = new pg.Pool(
+        createPgPoolConfig(process.env.DATABASE_URL, {
+          max: 5,
+          idleTimeoutMillis: 10000,
+          connectionTimeoutMillis: 10000,
+        })
+      );
+      attachDatabasePool(pool);
       pool.on("error", (err) => {
         console.error("postgres pool error:", err.message);
       });

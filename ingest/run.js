@@ -2,37 +2,32 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import pg from "pg";
+import { createPgPoolConfig, loadLocalEnv } from "../backend/src/env.js";
 import { fetchAllFeedRows, normaliseFeedRows } from "./fetch.js";
 import { createPostgresStore } from "./store.js";
 
-function loadLocalEnv(repoRoot) {
-  const envPath = path.join(repoRoot, ".env");
-  if (!fs.existsSync(envPath)) return;
-  for (const line of fs.readFileSync(envPath, "utf8").split(/\r?\n/)) {
-    const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.+?)\s*$/);
-    if (m && !process.env[m[1]]) {
-      process.env[m[1]] = m[2].replace(/^['"]|['"]$/g, "");
-    }
-  }
-}
-
 export async function runIngest({
-  databaseUrl = process.env.DATABASE_URL,
+  databaseUrl = process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL,
   apiKey = process.env.DATA_GOV_API_KEY,
   relayUrl = process.env.DATA_GOV_RELAY_URL,
+  fromSnapshot = false,
 } = {}) {
   if (!databaseUrl) {
-    throw new Error("DATABASE_URL is required for ingest/run.js");
+    throw new Error("DATABASE_URL_UNPOOLED or DATABASE_URL is required for ingest/run.js");
   }
-  const { rows } = await fetchAllFeedRows({ apiKey, relayUrl });
-  const stations = normaliseFeedRows(rows);
+  const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+  let stations;
+  if (fromSnapshot) {
+    const snap = JSON.parse(
+      fs.readFileSync(path.join(repoRoot, "data", "snapshot.json"), "utf8")
+    );
+    stations = snap.stations;
+  } else {
+    const { rows } = await fetchAllFeedRows({ apiKey, relayUrl });
+    stations = normaliseFeedRows(rows);
+  }
 
-  const pool = new pg.Pool({
-    connectionString: databaseUrl,
-    ssl: databaseUrl.includes("localhost") || databaseUrl.includes("127.0.0.1")
-      ? false
-      : { rejectUnauthorized: false },
-  });
+  const pool = new pg.Pool(createPgPoolConfig(databaseUrl));
 
   try {
     const store = createPostgresStore(pool);
@@ -51,5 +46,5 @@ const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPat
 if (isMain) {
   const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
   loadLocalEnv(repoRoot);
-  await runIngest();
+  await runIngest({ fromSnapshot: process.argv.includes("--from-snapshot") });
 }
