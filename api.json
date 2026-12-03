@@ -42,6 +42,20 @@
   ],
   "submission": {
     "terms": ["india air quality api", "cpcb aqi api", "india naqi rest api"],
-    "targets": []
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India Air Quality",
+          "url": "https://india-air-quality-api.vercel.app/docs",
+          "description": "CPCB/SPCB air quality stations in India with National AQI and hourly history",
+          "category": "Environment",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
   }
 }
