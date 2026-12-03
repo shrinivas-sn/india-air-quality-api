@@ -151,7 +151,9 @@ export async function fetchAllFeedRows({
       ? `${relayUrl}?resource=${RESOURCE_ID}&offset=${offset}&limit=${PAGE_LIMIT}`
       : `${DATA_GOV_BASE}?api-key=${encodeURIComponent(apiKey)}&format=json&limit=${PAGE_LIMIT}&offset=${offset}`;
     const headers = relayUrl ? { "x-api-key": apiKey } : undefined;
-    const data = await fetchPageWithRetry(target, (u) => fetchImpl(u, { headers }));
+    const data = await fetchPageWithRetry(target, (u) =>
+      fetchImpl(u, { headers, signal: AbortSignal.timeout(15000) })
+    );
     if (!updatedDate && data.updated_date) updatedDate = data.updated_date;
     const batch = Array.isArray(data.records) ? data.records : [];
     rows.push(...batch);

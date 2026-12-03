@@ -22,7 +22,25 @@ Append-only record of design, architecture, build, and quality-gate decisions.
 
 ## 2026-12-03 — Quality Gates & Verification Audit (Task 1.7)
 
-- **no-ai-slop attempt 1:** STARTED
-- **no-ai-slop-writing attempt 1:** STARTED
-- **security-review attempt 1:** STARTED
-- **prod-bug-auditor attempt 1:** STARTED
+- **real-data-gate:** PASS (`0 finding(s)`).
+- **manifest validate & sync-identity --check:** PASS (`valid: api.json`, `OK 1 projects`).
+- **offline production probes:** `portal-routing-config` PASS, `no-localhost-source` PASS (`30` files), `license-file` PASS, `guide-claims` PASS.
+- **no-ai-slop attempt 1:** STARTED -> PASS. Removed `.eyebrow` pills above `<h1>` in `HomePage.jsx`; verified domain-derived Atmospheric Observatory palette and WCAG AA AQI category badges (`>= 5.18:1` contrast) across all pages, desktop (`1280x800`) and mobile (`390x844`) `0px` horizontal overflow.
+- **no-ai-slop-writing attempt 1:** STARTED -> PASS. Removed em dashes in `HomePage.jsx` and `guidesData.js`; verified plain technical prose in `README.md`, `about.json`, `DocsPage.jsx`, and both guides.
+- **security-review attempt 1:** STARTED -> PASS. Added `MAX_QUERY_LEN = 200` guard (`400 INVALID_PARAM`) in `backend/src/aqi-service.js`, `AbortSignal.timeout(15000)` on upstream fetches in `ingest/fetch.js`, parameterized Postgres SQL in `ingest/store.js`, `cors({ origin: "*" })`, `express-rate-limit` (100/15m), security headers (`nosniff`, `DENY`, `strict-origin-when-cross-origin`), and zero committed secrets.
+- **prod-bug-auditor attempt 1:** STARTED -> PASS (8/8 dimensions Pass; 0 CONFIRMED/PLAUSIBLE findings after fix). Caught and fixed React hydration mismatch (`#425/#418/#423`) caused by `OriginProvider` passing `window.location.origin` instead of `DEFAULT_SITE_URL` before hydration; added `pool.on('error')` handler in `aqi-service.js`.
+- **Verification run (post-final edit):** `npm run verify` exit `0` (`13/13` ingest+backend+known-truths tests, `3/3` SSR tests, Vite+SSG `8` pages + `404.html`, `4/4` dist tests, `verify:seo` `0 errors, 0 warnings`). Local server protocol checks (`/` JSON/HTML `200`, `/health` `200` `no-store`, `/v1/*` `Access-Control-Allow-Origin: *` keyless, `/llms.txt`, `/openapi.json`, `/robots.txt`, `/sitemap.xml`, `404` HTML/JSON) and Playwright Edge (`1280x800` + `390x844`, `0` console/page errors, `0px` overflow, Playground live query `json_len=3429`) all PASS.
+
+### Side-by-side raw feed vs `/v1/aqi/latest` (3 non-first stations, 03-12-2026 10:00 IST)
+
+1. **`andhra-pradesh-kadapa-yerramukkapalli-kadapa-appcb`**
+   - `/v1/aqi/latest`: `{"name":"Yerramukkapalli, Kadapa - APPCB","city":"Kadapa","state":"Andhra Pradesh","hour":"2026-12-03T04:30:00.000Z","aqi":66,"category":"Satisfactory","dominant":"CO","valid":true,"pollutants":{"pm25":60,"pm10":61,"no2":33,"so2":11,"co":66,"o3":28,"nh3":7}}`
+   - Raw `3b01bcb8` rows: `SO2 avg=11`, `CO avg=66`, `PM2.5 avg=60`, `OZONE avg=28`, `NO2 avg=33`, `PM10 avg=61`, `NH3 avg=7` (`last_update: 03-12-2026 10:00:00`).
+
+2. **`assam-byrnihat-central-academy-for-sfs-byrnihat-pcba`**
+   - `/v1/aqi/latest`: `{"name":"Central Academy for SFS, Byrnihat - PCBA","city":"Byrnihat","state":"Assam","hour":"2026-12-03T04:30:00.000Z","aqi":126,"category":"Moderately polluted","dominant":"PM2.5","valid":true,"pollutants":{"pm25":126,"pm10":90,"no2":7,"so2":33,"co":52,"o3":12,"nh3":4}}`
+   - Raw `3b01bcb8` rows: `NO2 avg=7`, `PM2.5 avg=126`, `PM10 avg=90`, `SO2 avg=33`, `CO avg=52`, `NH3 avg=4`, `OZONE avg=12` (`last_update: 03-12-2026 10:00:00`).
+
+3. **`bihar-katihar-mirchaibari-katihar-bspcb`**
+   - `/v1/aqi/latest`: `{"name":"Mirchaibari, Katihar - BSPCB","city":"Katihar","state":"Bihar","hour":"2026-12-03T04:30:00.000Z","aqi":141,"category":"Moderately polluted","dominant":"PM2.5","valid":true,"pollutants":{"pm25":141,"pm10":112,"no2":10,"so2":19,"co":76,"o3":20,"nh3":1}}`
+   - Raw `3b01bcb8` rows: `PM2.5 avg=141`, `SO2 avg=19`, `PM10 avg=112`, `NH3 avg=1`, `CO avg=76`, `NO2 avg=10`, `OZONE avg=20` (`last_update: 03-12-2026 10:00:00`).

@@ -6,6 +6,7 @@ import { NAQI_CATEGORIES } from "../../ingest/naqi.js";
 import { createMemoryStore, createPostgresStore } from "../../ingest/store.js";
 
 const MAX_HISTORY_DAYS = 31;
+const MAX_QUERY_LEN = 200;
 const MS_PER_DAY = 86_400_000;
 const VALID_CATEGORIES = NAQI_CATEGORIES.map((c) => c.name);
 
@@ -44,6 +45,19 @@ function parseLimit(raw, defaultLimit = 100, maxLimit = 1000) {
   return n;
 }
 
+function cleanParam(raw, name) {
+  if (raw === undefined || raw === null) return undefined;
+  if (typeof raw !== "string") {
+    throw new ApiError(400, "INVALID_PARAM", `${name} must be a string`);
+  }
+  const trimmed = raw.trim();
+  if (!trimmed) return undefined;
+  if (trimmed.length > MAX_QUERY_LEN) {
+    throw new ApiError(400, "INVALID_PARAM", `${name} exceeds ${MAX_QUERY_LEN} characters`);
+  }
+  return trimmed;
+}
+
 function formatReading(row) {
   return {
     station_id: row.id ?? row.station_id,
@@ -74,15 +88,19 @@ export function createAqiService(options = {}) {
   let store = options.store;
   let fetchedAt = options.fetchedAt ?? null;
 
+  let pool = null;
   if (!store) {
     if (process.env.DATABASE_URL) {
-      const pool = new pg.Pool({
+      pool = new pg.Pool({
         connectionString: process.env.DATABASE_URL,
         ssl:
           process.env.DATABASE_URL.includes("localhost") ||
           process.env.DATABASE_URL.includes("127.0.0.1")
             ? false
             : { rejectUnauthorized: false },
+      });
+      pool.on("error", (err) => {
+        console.error("postgres pool error:", err.message);
       });
       store = createPostgresStore(pool);
     } else {
@@ -134,9 +152,9 @@ export function createAqiService(options = {}) {
     },
 
     async getStations(query = {}) {
-      const state = query.state?.trim() || undefined;
-      const city = query.city?.trim() || undefined;
-      const q = query.q?.trim() || undefined;
+      const state = cleanParam(query.state, "state");
+      const city = cleanParam(query.city, "city");
+      const q = cleanParam(query.q, "q");
       const limit = parseLimit(query.limit, 100, 1000);
       await assertValidFilters({ state, city });
 
@@ -154,10 +172,10 @@ export function createAqiService(options = {}) {
     },
 
     async getLatestAqi(query = {}) {
-      const station = query.station?.trim() || undefined;
-      const state = query.state?.trim() || undefined;
-      const city = query.city?.trim() || undefined;
-      const category = query.category?.trim() || undefined;
+      const station = cleanParam(query.station, "station");
+      const state = cleanParam(query.state, "state");
+      const city = cleanParam(query.city, "city");
+      const category = cleanParam(query.category, "category");
       const limit = parseLimit(query.limit, 100, 1000);
       await assertValidFilters({ state, city, category });
 
@@ -188,7 +206,7 @@ export function createAqiService(options = {}) {
     },
 
     async getHistory(query = {}) {
-      const stationRef = query.station?.trim();
+      const stationRef = cleanParam(query.station, "station");
       if (!stationRef) {
         throw new ApiError(
           400,
@@ -261,8 +279,8 @@ export function createAqiService(options = {}) {
     },
 
     async getCities(query = {}) {
-      const state = query.state?.trim() || undefined;
-      const q = query.q?.trim() || undefined;
+      const state = cleanParam(query.state, "state");
+      const q = cleanParam(query.q, "q");
       const limit = parseLimit(query.limit, 100, 1000);
       await assertValidFilters({ state });
 

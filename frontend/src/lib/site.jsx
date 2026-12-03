@@ -1,4 +1,4 @@
-import React, { createContext, useContext } from 'react';
+import React, { createContext, useContext, useEffect, useState } from 'react';
 import { DEFAULT_SITE_URL } from '../content/site';
 
 const OriginContext = createContext(DEFAULT_SITE_URL);
@@ -8,9 +8,14 @@ export function OriginProvider({ value, children }) {
 }
 
 export function useSiteOrigin() {
-  const ctx = useContext(OriginContext);
-  if (typeof window !== 'undefined' && window.location?.origin) {
-    return window.location.origin;
-  }
-  return ctx || DEFAULT_SITE_URL;
+  const ctx = useContext(OriginContext) || DEFAULT_SITE_URL;
+  const [origin, setOrigin] = useState(ctx);
+
+  useEffect(() => {
+    if (typeof window !== 'undefined' && window.location?.origin) {
+      setOrigin(window.location.origin);
+    }
+  }, []);
+
+  return origin;
 }

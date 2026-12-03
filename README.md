@@ -2,7 +2,7 @@
 
 Free, keyless REST API for CPCB/SPCB continuous air quality stations in India with computed National AQI, city roll-ups, and 180-day hourly history.
 
-Status: built (awaiting quality gates)
+Status: prod-audit-passed (awaiting owner deploy)
 
 ## Endpoints
 

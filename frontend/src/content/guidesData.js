@@ -19,7 +19,7 @@ export const GUIDES = [
         heading: 'The three-pollutant and particulate rule',
         paragraphs: [
           'Under CPCB\'s National Air Quality Index rules, a station reports a valid aggregate AQI only when at least three pollutants have non-NA readings and at least one of them is PM2.5 or PM10.',
-          'In the 2026-12-03 10:00 IST snapshot, Bengaluru had 9 stations, but Bapuji Nagar - KSPCB reported 5 gases (CO=26, NH3=2, SO2=23, NO2=27, OZONE=32) with PM2.5 and PM10 both NA. Our API marks that station valid: false and excludes it from Bengaluru\'s city mean, yielding 76 across the 8 valid stations—matching CPCB\'s official city bulletin.',
+          'In the 2026-12-03 10:00 IST snapshot, Bengaluru had 9 stations, but Bapuji Nagar - KSPCB reported 5 gases (CO=26, NH3=2, SO2=23, NO2=27, OZONE=32) with PM2.5 and PM10 both NA. Our API marks that station valid: false and excludes it from Bengaluru\'s city mean, yielding 76 across the 8 valid stations, matching CPCB\'s official city bulletin.',
         ],
       },
       {

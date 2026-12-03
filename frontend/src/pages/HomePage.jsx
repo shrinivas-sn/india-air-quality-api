@@ -57,15 +57,11 @@ export default function HomePage() {
   return (
     <div className="page-stack">
       <section className="hero card">
-        <div className="hero-top">
-          <span className="eyebrow">CPCB CAAQMS · Keyless REST /v1</span>
-          <span className="eyebrow-mono">CORS * · 100 req / 15 min</span>
-        </div>
         <h1>India Air Quality API</h1>
         <p className="hero-lead">
           Query {snapshot.meta.station_count} CPCB/SPCB continuous air quality stations across{' '}
           {snapshot.meta.city_count} Indian cities with computed National AQI, dominant pollutant,
-          city roll-ups, and 180-day hourly history—without API keys.
+          city roll-ups, and 180-day hourly history without API keys.
         </p>
 
         <div className="metric-grid">
