@@ -15,16 +15,33 @@
     "Air quality forecasts or medical/health advisories",
     "Citizen/private sensor networks outside official CPCB/SPCB CAAQMS stations"
   ],
-  "stack": null,
-  "deploy": {
-    "portal_url": null,
-    "api_base_url": null,
-    "health_path": null,
-    "warmup_path": null
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5-pg",
+    "frontend": "react18-vite5",
+    "storage": "postgres-180d-retention"
   },
-  "routes": [],
+  "deploy": {
+    "portal_url": "https://india-air-quality-api.vercel.app",
+    "api_base_url": "https://india-air-quality-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/cities?limit=5"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/about", "base": "portal", "kind": "page" },
+    { "path": "/v1/stations?state=Karnataka&limit=5", "base": "api", "kind": "api" },
+    { "path": "/v1/aqi/latest?city=Bengaluru", "base": "api", "kind": "api" },
+    { "path": "/v1/aqi/history?station=karnataka-bengaluru-btm-layout-bengaluru-cpcb", "base": "api", "kind": "api" },
+    { "path": "/v1/cities?state=Karnataka", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
   "submission": {
-    "terms": [],
+    "terms": ["india air quality api", "cpcb aqi api", "india naqi rest api"],
     "targets": []
   }
 }

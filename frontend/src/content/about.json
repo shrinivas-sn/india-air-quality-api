@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India Air Quality API exists: CPCB monitoring stations, computed National AQI, and hourly history as JSON, who built it, and how to report issues.",
+  "problem": "CPCB publishes hourly ambient air quality readings on data.gov.in across thousands of per-pollutant rows that require a registered API key and omit aggregated station AQI and history. Developers building city dashboards or automation scripts either have to paginate raw pollutant rows themselves or rely on gated third-party APIs.",
+  "whyBuilt": "I built this API so any developer can query station readings, computed National AQI, city roll-ups, and hourly history through one keyless REST request. Every response attributes the official CPCB source on data.gov.in and states when a station lacks enough pollutants for a valid NAQI.",
+  "audiences": [
+    "Civic tech and climate dashboard developers",
+    "Home automation and notification script authors",
+    "Environmental researchers and data journalists"
+  ],
+  "howMade": "An hourly ingest fetches paginated records from data.gov.in resource 3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69, normalises station metadata, computes station and city National AQI under CPCB sufficiency rules, and stores 180 days of station-hour history in Postgres.",
+  "updated": "2026-12-03"
+}

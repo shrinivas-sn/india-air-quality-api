@@ -1,0 +1,2410 @@
+{
+  "meta": {
+    "latest_fetched_at": "2026-12-03T05:27:54.065Z",
+    "latest_hour": "2026-12-03T04:30:00.000Z",
+    "station_count": 563,
+    "valid_station_count": 548,
+    "city_count": 290,
+    "state_count": 30,
+    "source_updated_date": "2026-12-03T05:06:08Z"
+  },
+  "states": [
+    "Andhra Pradesh",
+    "Assam",
+    "Bihar",
+    "Chandigarh",
+    "Chhattisgarh",
+    "Delhi",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Ladakh",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "cities": [
+    {
+      "city": "Amaravati",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 72,
+      "aqi_worst": 72,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Anantapur",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 72,
+      "aqi_worst": 72,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Chittoor",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 55,
+      "aqi_worst": 55,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Eluru",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 56,
+      "aqi_worst": 56,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 67,
+      "aqi_worst": 67,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Kadapa",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 66,
+      "aqi_worst": 66,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Kakinada",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 75,
+      "aqi_worst": 75,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Kurnool",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 74,
+      "aqi_worst": 74,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Machilipatnam",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 55,
+      "aqi_worst": 55,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Nellore",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 63,
+      "aqi_worst": 63,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Ongole",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 54,
+      "aqi_worst": 54,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Rajamahendravaram",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 66,
+      "aqi_worst": 66,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Srikakulam",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 68,
+      "aqi_worst": 68,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Tirumala",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 43,
+      "aqi_worst": 43,
+      "category": "Good"
+    },
+    {
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 60,
+      "aqi_worst": 60,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 61,
+      "aqi_worst": 67,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "aqi_mean": 55,
+      "aqi_worst": 73,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Byrnihat",
+      "state": "Assam",
+      "aqi_mean": 126,
+      "aqi_worst": 126,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Guwahati",
+      "state": "Assam",
+      "aqi_mean": 119,
+      "aqi_worst": 211,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Nagaon",
+      "state": "Assam",
+      "aqi_mean": 67,
+      "aqi_worst": 67,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Nalbari",
+      "state": "Assam",
+      "aqi_mean": 83,
+      "aqi_worst": 83,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Silchar",
+      "state": "Assam",
+      "aqi_mean": 63,
+      "aqi_worst": 63,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Sivasagar",
+      "state": "Assam",
+      "aqi_mean": 57,
+      "aqi_worst": 57,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Araria",
+      "state": "Bihar",
+      "aqi_mean": 232,
+      "aqi_worst": 232,
+      "category": "Poor"
+    },
+    {
+      "city": "Arrah",
+      "state": "Bihar",
+      "aqi_mean": 185,
+      "aqi_worst": 185,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Aurangabad",
+      "state": "Bihar",
+      "aqi_mean": 203,
+      "aqi_worst": 203,
+      "category": "Poor"
+    },
+    {
+      "city": "Begusarai",
+      "state": "Bihar",
+      "aqi_mean": 135,
+      "aqi_worst": 135,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bettiah",
+      "state": "Bihar",
+      "aqi_mean": 178,
+      "aqi_worst": 178,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "aqi_mean": 171,
+      "aqi_worst": 191,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bihar Sharif",
+      "state": "Bihar",
+      "aqi_mean": 123,
+      "aqi_worst": 123,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Buxar",
+      "state": "Bihar",
+      "aqi_mean": 208,
+      "aqi_worst": 208,
+      "category": "Poor"
+    },
+    {
+      "city": "Chhapra",
+      "state": "Bihar",
+      "aqi_mean": 119,
+      "aqi_worst": 119,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Gaya",
+      "state": "Bihar",
+      "aqi_mean": 213,
+      "aqi_worst": 266,
+      "category": "Poor"
+    },
+    {
+      "city": "Gopalganj",
+      "state": "Bihar",
+      "aqi_mean": 152,
+      "aqi_worst": 152,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Hajipur",
+      "state": "Bihar",
+      "aqi_mean": 213,
+      "aqi_worst": 213,
+      "category": "Poor"
+    },
+    {
+      "city": "Jamui",
+      "state": "Bihar",
+      "aqi_mean": 160,
+      "aqi_worst": 160,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Katihar",
+      "state": "Bihar",
+      "aqi_mean": 141,
+      "aqi_worst": 141,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Kishanganj",
+      "state": "Bihar",
+      "aqi_mean": 73,
+      "aqi_worst": 73,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Kiul",
+      "state": "Bihar",
+      "aqi_mean": 210,
+      "aqi_worst": 210,
+      "category": "Poor"
+    },
+    {
+      "city": "Madhubani",
+      "state": "Bihar",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Manguraha",
+      "state": "Bihar",
+      "aqi_mean": 43,
+      "aqi_worst": 43,
+      "category": "Good"
+    },
+    {
+      "city": "Motihari",
+      "state": "Bihar",
+      "aqi_mean": 236,
+      "aqi_worst": 236,
+      "category": "Poor"
+    },
+    {
+      "city": "Munger",
+      "state": "Bihar",
+      "aqi_mean": 127,
+      "aqi_worst": 127,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Muzaffarpur",
+      "state": "Bihar",
+      "aqi_mean": 104,
+      "aqi_worst": 135,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Patna",
+      "state": "Bihar",
+      "aqi_mean": 132,
+      "aqi_worst": 196,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Purnia",
+      "state": "Bihar",
+      "aqi_mean": 163,
+      "aqi_worst": 163,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Rajgir",
+      "state": "Bihar",
+      "aqi_mean": 171,
+      "aqi_worst": 171,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Ramgarh",
+      "state": "Bihar",
+      "aqi_mean": 177,
+      "aqi_worst": 177,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Saharsa",
+      "state": "Bihar",
+      "aqi_mean": 176,
+      "aqi_worst": 176,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Samastipur",
+      "state": "Bihar",
+      "aqi_mean": 63,
+      "aqi_worst": 63,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Sitamarhi",
+      "state": "Bihar",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Siwan",
+      "state": "Bihar",
+      "aqi_mean": 78,
+      "aqi_worst": 78,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "aqi_mean": 124,
+      "aqi_worst": 130,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bhilai",
+      "state": "Chhattisgarh",
+      "aqi_mean": 65,
+      "aqi_worst": 66,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "aqi_mean": 73,
+      "aqi_worst": 73,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Chhal",
+      "state": "Chhattisgarh",
+      "aqi_mean": 74,
+      "aqi_worst": 74,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Korba",
+      "state": "Chhattisgarh",
+      "aqi_mean": 53,
+      "aqi_worst": 61,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Kunjemura",
+      "state": "Chhattisgarh",
+      "aqi_mean": 103,
+      "aqi_worst": 103,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "aqi_mean": 76,
+      "aqi_worst": 91,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Tumidih",
+      "state": "Chhattisgarh",
+      "aqi_mean": 113,
+      "aqi_worst": 113,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "aqi_mean": 310,
+      "aqi_worst": 395,
+      "category": "Very poor"
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "aqi_mean": 143,
+      "aqi_worst": 222,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Ankleshwar",
+      "state": "Gujarat",
+      "aqi_mean": 168,
+      "aqi_worst": 168,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "aqi_mean": 125,
+      "aqi_worst": 125,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "aqi_mean": 143,
+      "aqi_worst": 168,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Mehsana",
+      "state": "Gujarat",
+      "aqi_mean": 95,
+      "aqi_worst": 95,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Nandesari",
+      "state": "Gujarat",
+      "aqi_mean": 87,
+      "aqi_worst": 87,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "aqi_mean": 112,
+      "aqi_worst": 112,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Surat",
+      "state": "Gujarat",
+      "aqi_mean": 126,
+      "aqi_worst": 157,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "aqi_mean": 134,
+      "aqi_worst": 134,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Vapi",
+      "state": "Gujarat",
+      "aqi_mean": 85,
+      "aqi_worst": 85,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Vatva",
+      "state": "Gujarat",
+      "aqi_mean": 133,
+      "aqi_worst": 133,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Ambala",
+      "state": "Haryana",
+      "aqi_mean": 196,
+      "aqi_worst": 196,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bahadurgarh",
+      "state": "Haryana",
+      "aqi_mean": 286,
+      "aqi_worst": 286,
+      "category": "Poor"
+    },
+    {
+      "city": "Ballabgarh",
+      "state": "Haryana",
+      "aqi_mean": 264,
+      "aqi_worst": 264,
+      "category": "Poor"
+    },
+    {
+      "city": "Bhiwani",
+      "state": "Haryana",
+      "aqi_mean": 307,
+      "aqi_worst": 307,
+      "category": "Very poor"
+    },
+    {
+      "city": "Charkhi Dadri",
+      "state": "Haryana",
+      "aqi_mean": 195,
+      "aqi_worst": 195,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Dharuhera",
+      "state": "Haryana",
+      "aqi_mean": 293,
+      "aqi_worst": 293,
+      "category": "Poor"
+    },
+    {
+      "city": "Faridabad",
+      "state": "Haryana",
+      "aqi_mean": 182,
+      "aqi_worst": 301,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Fatehabad",
+      "state": "Haryana",
+      "aqi_mean": 70,
+      "aqi_worst": 70,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Gurugram",
+      "state": "Haryana",
+      "aqi_mean": 288,
+      "aqi_worst": 303,
+      "category": "Poor"
+    },
+    {
+      "city": "Hisar",
+      "state": "Haryana",
+      "aqi_mean": 223,
+      "aqi_worst": 223,
+      "category": "Poor"
+    },
+    {
+      "city": "Jind",
+      "state": "Haryana",
+      "aqi_mean": 136,
+      "aqi_worst": 136,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Kaithal",
+      "state": "Haryana",
+      "aqi_mean": 146,
+      "aqi_worst": 146,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Karnal",
+      "state": "Haryana",
+      "aqi_mean": 255,
+      "aqi_worst": 255,
+      "category": "Poor"
+    },
+    {
+      "city": "Kurukshetra",
+      "state": "Haryana",
+      "aqi_mean": 262,
+      "aqi_worst": 262,
+      "category": "Poor"
+    },
+    {
+      "city": "Mandikhera",
+      "state": "Haryana",
+      "aqi_mean": 107,
+      "aqi_worst": 107,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Manesar",
+      "state": "Haryana",
+      "aqi_mean": 239,
+      "aqi_worst": 239,
+      "category": "Poor"
+    },
+    {
+      "city": "Narnaul",
+      "state": "Haryana",
+      "aqi_mean": 176,
+      "aqi_worst": 176,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Palwal",
+      "state": "Haryana",
+      "aqi_mean": 90,
+      "aqi_worst": 90,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Panchgaon",
+      "state": "Haryana",
+      "aqi_mean": 344,
+      "aqi_worst": 344,
+      "category": "Very poor"
+    },
+    {
+      "city": "Panipat",
+      "state": "Haryana",
+      "aqi_mean": 214,
+      "aqi_worst": 214,
+      "category": "Poor"
+    },
+    {
+      "city": "Rohtak",
+      "state": "Haryana",
+      "aqi_mean": 168,
+      "aqi_worst": 168,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Sirsa",
+      "state": "Haryana",
+      "aqi_mean": 210,
+      "aqi_worst": 210,
+      "category": "Poor"
+    },
+    {
+      "city": "Sonipat",
+      "state": "Haryana",
+      "aqi_mean": 240,
+      "aqi_worst": 240,
+      "category": "Poor"
+    },
+    {
+      "city": "Yamuna Nagar",
+      "state": "Haryana",
+      "aqi_mean": 214,
+      "aqi_worst": 214,
+      "category": "Poor"
+    },
+    {
+      "city": "Baddi",
+      "state": "Himachal Pradesh",
+      "aqi_mean": 259,
+      "aqi_worst": 259,
+      "category": "Poor"
+    },
+    {
+      "city": "Pampore",
+      "state": "Jammu and Kashmir",
+      "aqi_mean": 157,
+      "aqi_worst": 157,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "aqi_mean": 200,
+      "aqi_worst": 206,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Dhanbad",
+      "state": "Jharkhand",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Jorapokhar",
+      "state": "Jharkhand",
+      "aqi_mean": 132,
+      "aqi_worst": 132,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bagalkot",
+      "state": "Karnataka",
+      "aqi_mean": 57,
+      "aqi_worst": 57,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "aqi_mean": 75,
+      "aqi_worst": 75,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "aqi_mean": 76,
+      "aqi_worst": 108,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Chamarajanagar",
+      "state": "Karnataka",
+      "aqi_mean": 48,
+      "aqi_worst": 48,
+      "category": "Good"
+    },
+    {
+      "city": "Chikkaballapur",
+      "state": "Karnataka",
+      "aqi_mean": 19,
+      "aqi_worst": 19,
+      "category": "Good"
+    },
+    {
+      "city": "Chikkamagaluru",
+      "state": "Karnataka",
+      "aqi_mean": 37,
+      "aqi_worst": 37,
+      "category": "Good"
+    },
+    {
+      "city": "Dharwad",
+      "state": "Karnataka",
+      "aqi_mean": 94,
+      "aqi_worst": 94,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Haveri",
+      "state": "Karnataka",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Hubballi",
+      "state": "Karnataka",
+      "aqi_mean": 65,
+      "aqi_worst": 65,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Kalaburagi",
+      "state": "Karnataka",
+      "aqi_mean": 37,
+      "aqi_worst": 37,
+      "category": "Good"
+    },
+    {
+      "city": "Karwar",
+      "state": "Karnataka",
+      "aqi_mean": 50,
+      "aqi_worst": 50,
+      "category": "Good"
+    },
+    {
+      "city": "Kolar",
+      "state": "Karnataka",
+      "aqi_mean": 66,
+      "aqi_worst": 66,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Koppal",
+      "state": "Karnataka",
+      "aqi_mean": 95,
+      "aqi_worst": 95,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Madikeri",
+      "state": "Karnataka",
+      "aqi_mean": 24,
+      "aqi_worst": 24,
+      "category": "Good"
+    },
+    {
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "aqi_mean": 81,
+      "aqi_worst": 81,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Ramanagara",
+      "state": "Karnataka",
+      "aqi_mean": 39,
+      "aqi_worst": 39,
+      "category": "Good"
+    },
+    {
+      "city": "Shivamogga",
+      "state": "Karnataka",
+      "aqi_mean": 62,
+      "aqi_worst": 62,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Udupi",
+      "state": "Karnataka",
+      "aqi_mean": 76,
+      "aqi_worst": 76,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Yadgir",
+      "state": "Karnataka",
+      "aqi_mean": 53,
+      "aqi_worst": 53,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Eloor",
+      "state": "Kerala",
+      "aqi_mean": 60,
+      "aqi_worst": 60,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Kannur",
+      "state": "Kerala",
+      "aqi_mean": 87,
+      "aqi_worst": 87,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "aqi_mean": 68,
+      "aqi_worst": 68,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Thrissur",
+      "state": "Kerala",
+      "aqi_mean": 59,
+      "aqi_worst": 59,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Leh",
+      "state": "Ladakh",
+      "aqi_mean": 95,
+      "aqi_worst": 95,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 229,
+      "aqi_worst": 276,
+      "category": "Poor"
+    },
+    {
+      "city": "Damoh",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 221,
+      "aqi_worst": 221,
+      "category": "Poor"
+    },
+    {
+      "city": "Dewas",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 130,
+      "aqi_worst": 130,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 245,
+      "aqi_worst": 286,
+      "category": "Poor"
+    },
+    {
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 106,
+      "aqi_worst": 173,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 115,
+      "aqi_worst": 187,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Katni",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 168,
+      "aqi_worst": 168,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Maihar",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 60,
+      "aqi_worst": 60,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Mandideep",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 271,
+      "aqi_worst": 271,
+      "category": "Poor"
+    },
+    {
+      "city": "Pithampur",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 233,
+      "aqi_worst": 233,
+      "category": "Poor"
+    },
+    {
+      "city": "Ratlam",
+      "state": "Madhya Pradesh",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Sagar",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 137,
+      "aqi_worst": 172,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Satna",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 70,
+      "aqi_worst": 70,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Singrauli",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 226,
+      "aqi_worst": 226,
+      "category": "Poor"
+    },
+    {
+      "city": "Ujjain",
+      "state": "Madhya Pradesh",
+      "aqi_mean": 252,
+      "aqi_worst": 252,
+      "category": "Poor"
+    },
+    {
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "aqi_mean": 99,
+      "aqi_worst": 99,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Akola",
+      "state": "Maharashtra",
+      "aqi_mean": 103,
+      "aqi_worst": 103,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Ambernath",
+      "state": "Maharashtra",
+      "aqi_mean": 116,
+      "aqi_worst": 116,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "aqi_mean": 95,
+      "aqi_worst": 111,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "aqi_mean": 81,
+      "aqi_worst": 106,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Badlapur",
+      "state": "Maharashtra",
+      "aqi_mean": 102,
+      "aqi_worst": 102,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Beed",
+      "state": "Maharashtra",
+      "aqi_mean": 87,
+      "aqi_worst": 87,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Belapur",
+      "state": "Maharashtra",
+      "aqi_mean": 130,
+      "aqi_worst": 130,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bhiwandi",
+      "state": "Maharashtra",
+      "aqi_mean": 145,
+      "aqi_worst": 145,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Boisar",
+      "state": "Maharashtra",
+      "aqi_mean": 86,
+      "aqi_worst": 86,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "aqi_mean": 112,
+      "aqi_worst": 118,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Dhule",
+      "state": "Maharashtra",
+      "aqi_mean": 142,
+      "aqi_worst": 142,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Dombivli",
+      "state": "Maharashtra",
+      "aqi_mean": 97,
+      "aqi_worst": 97,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Hingoli",
+      "state": "Maharashtra",
+      "aqi_mean": 47,
+      "aqi_worst": 47,
+      "category": "Good"
+    },
+    {
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "aqi_mean": 104,
+      "aqi_worst": 104,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Jalna",
+      "state": "Maharashtra",
+      "aqi_mean": 113,
+      "aqi_worst": 113,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "aqi_mean": 146,
+      "aqi_worst": 202,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "aqi_mean": 71,
+      "aqi_worst": 86,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Latur",
+      "state": "Maharashtra",
+      "aqi_mean": 97,
+      "aqi_worst": 97,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Mahad",
+      "state": "Maharashtra",
+      "aqi_mean": 129,
+      "aqi_worst": 129,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Malegaon",
+      "state": "Maharashtra",
+      "aqi_mean": 150,
+      "aqi_worst": 150,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Mira-Bhayandar",
+      "state": "Maharashtra",
+      "aqi_mean": 123,
+      "aqi_worst": 123,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "aqi_mean": 109,
+      "aqi_worst": 159,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "aqi_mean": 169,
+      "aqi_worst": 195,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Nanded",
+      "state": "Maharashtra",
+      "aqi_mean": 97,
+      "aqi_worst": 97,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "aqi_mean": 107,
+      "aqi_worst": 111,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "aqi_mean": 116,
+      "aqi_worst": 144,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Parbhani",
+      "state": "Maharashtra",
+      "aqi_mean": 92,
+      "aqi_worst": 92,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Pimpri-Chinchwad",
+      "state": "Maharashtra",
+      "aqi_mean": 192,
+      "aqi_worst": 277,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "aqi_mean": 159,
+      "aqi_worst": 213,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "aqi_mean": 78,
+      "aqi_worst": 78,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Satara",
+      "state": "Maharashtra",
+      "aqi_mean": 55,
+      "aqi_worst": 55,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "aqi_mean": 77,
+      "aqi_worst": 81,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Thane",
+      "state": "Maharashtra",
+      "aqi_mean": 104,
+      "aqi_worst": 121,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Ulhasnagar",
+      "state": "Maharashtra",
+      "aqi_mean": 113,
+      "aqi_worst": 113,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Vasai",
+      "state": "Maharashtra",
+      "aqi_mean": 101,
+      "aqi_worst": 113,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Virar",
+      "state": "Maharashtra",
+      "aqi_mean": 86,
+      "aqi_worst": 86,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Byrnihat",
+      "state": "Meghalaya",
+      "aqi_mean": 100,
+      "aqi_worst": 100,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "aqi_mean": 47,
+      "aqi_worst": 56,
+      "category": "Good"
+    },
+    {
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Kohima",
+      "state": "Nagaland",
+      "aqi_mean": 68,
+      "aqi_worst": 68,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Angul",
+      "state": "Odisha",
+      "aqi_mean": 88,
+      "aqi_worst": 88,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Balasore",
+      "state": "Odisha",
+      "aqi_mean": 92,
+      "aqi_worst": 92,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Barbil",
+      "state": "Odisha",
+      "aqi_mean": 67,
+      "aqi_worst": 67,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Baripada",
+      "state": "Odisha",
+      "aqi_mean": 137,
+      "aqi_worst": 137,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "aqi_mean": 77,
+      "aqi_worst": 87,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Bileipada",
+      "state": "Odisha",
+      "aqi_mean": 251,
+      "aqi_worst": 251,
+      "category": "Poor"
+    },
+    {
+      "city": "Brajrajnagar",
+      "state": "Odisha",
+      "aqi_mean": 48,
+      "aqi_worst": 48,
+      "category": "Good"
+    },
+    {
+      "city": "Byasanagar",
+      "state": "Odisha",
+      "aqi_mean": 58,
+      "aqi_worst": 58,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Cuttack",
+      "state": "Odisha",
+      "aqi_mean": 83,
+      "aqi_worst": 83,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Keonjhar",
+      "state": "Odisha",
+      "aqi_mean": 88,
+      "aqi_worst": 88,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Nayagarh",
+      "state": "Odisha",
+      "aqi_mean": 90,
+      "aqi_worst": 90,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Paradeep",
+      "state": "Odisha",
+      "aqi_mean": 104,
+      "aqi_worst": 104,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Rairangpur",
+      "state": "Odisha",
+      "aqi_mean": 94,
+      "aqi_worst": 94,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Rourkela",
+      "state": "Odisha",
+      "aqi_mean": 88,
+      "aqi_worst": 120,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Suakati",
+      "state": "Odisha",
+      "aqi_mean": 115,
+      "aqi_worst": 115,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Talcher",
+      "state": "Odisha",
+      "aqi_mean": 145,
+      "aqi_worst": 145,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "aqi_mean": 29,
+      "aqi_worst": 29,
+      "category": "Good"
+    },
+    {
+      "city": "Amritsar",
+      "state": "Punjab",
+      "aqi_mean": 156,
+      "aqi_worst": 156,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bathinda",
+      "state": "Punjab",
+      "aqi_mean": 153,
+      "aqi_worst": 153,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "aqi_mean": 236,
+      "aqi_worst": 236,
+      "category": "Poor"
+    },
+    {
+      "city": "Khanna",
+      "state": "Punjab",
+      "aqi_mean": 130,
+      "aqi_worst": 130,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "aqi_mean": 228,
+      "aqi_worst": 228,
+      "category": "Poor"
+    },
+    {
+      "city": "Mandi Gobindgarh",
+      "state": "Punjab",
+      "aqi_mean": 198,
+      "aqi_worst": 198,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Patiala",
+      "state": "Punjab",
+      "aqi_mean": 140,
+      "aqi_worst": 140,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Rupnagar",
+      "state": "Punjab",
+      "aqi_mean": 50,
+      "aqi_worst": 50,
+      "category": "Good"
+    },
+    {
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "aqi_mean": 148,
+      "aqi_worst": 148,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Alwar",
+      "state": "Rajasthan",
+      "aqi_mean": 176,
+      "aqi_worst": 199,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Banswara",
+      "state": "Rajasthan",
+      "aqi_mean": 122,
+      "aqi_worst": 122,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Baran",
+      "state": "Rajasthan",
+      "aqi_mean": 138,
+      "aqi_worst": 138,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Barmer",
+      "state": "Rajasthan",
+      "aqi_mean": 159,
+      "aqi_worst": 159,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bharatpur",
+      "state": "Rajasthan",
+      "aqi_mean": 171,
+      "aqi_worst": 171,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bhilwara",
+      "state": "Rajasthan",
+      "aqi_mean": 206,
+      "aqi_worst": 206,
+      "category": "Poor"
+    },
+    {
+      "city": "Bhiwadi",
+      "state": "Rajasthan",
+      "aqi_mean": 276,
+      "aqi_worst": 295,
+      "category": "Poor"
+    },
+    {
+      "city": "Bikaner",
+      "state": "Rajasthan",
+      "aqi_mean": 223,
+      "aqi_worst": 223,
+      "category": "Poor"
+    },
+    {
+      "city": "Bundi",
+      "state": "Rajasthan",
+      "aqi_mean": 234,
+      "aqi_worst": 234,
+      "category": "Poor"
+    },
+    {
+      "city": "Chittorgarh",
+      "state": "Rajasthan",
+      "aqi_mean": 190,
+      "aqi_worst": 190,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Churu",
+      "state": "Rajasthan",
+      "aqi_mean": 266,
+      "aqi_worst": 266,
+      "category": "Poor"
+    },
+    {
+      "city": "Dausa",
+      "state": "Rajasthan",
+      "aqi_mean": 138,
+      "aqi_worst": 138,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Dholpur",
+      "state": "Rajasthan",
+      "aqi_mean": 168,
+      "aqi_worst": 168,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Dungarpur",
+      "state": "Rajasthan",
+      "aqi_mean": 126,
+      "aqi_worst": 126,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Hanumangarh",
+      "state": "Rajasthan",
+      "aqi_mean": 190,
+      "aqi_worst": 190,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "aqi_mean": 167,
+      "aqi_worst": 216,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Jaisalmer",
+      "state": "Rajasthan",
+      "aqi_mean": 200,
+      "aqi_worst": 200,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Jalore",
+      "state": "Rajasthan",
+      "aqi_mean": 221,
+      "aqi_worst": 221,
+      "category": "Poor"
+    },
+    {
+      "city": "Jhalawar",
+      "state": "Rajasthan",
+      "aqi_mean": 135,
+      "aqi_worst": 135,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Jhunjhunu",
+      "state": "Rajasthan",
+      "aqi_mean": 272,
+      "aqi_worst": 272,
+      "category": "Poor"
+    },
+    {
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "aqi_mean": 186,
+      "aqi_worst": 232,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Karauli",
+      "state": "Rajasthan",
+      "aqi_mean": 150,
+      "aqi_worst": 150,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Khairthal",
+      "state": "Rajasthan",
+      "aqi_mean": 317,
+      "aqi_worst": 317,
+      "category": "Very poor"
+    },
+    {
+      "city": "Kota",
+      "state": "Rajasthan",
+      "aqi_mean": 217,
+      "aqi_worst": 283,
+      "category": "Poor"
+    },
+    {
+      "city": "Kotputli",
+      "state": "Rajasthan",
+      "aqi_mean": 111,
+      "aqi_worst": 111,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Nagaur",
+      "state": "Rajasthan",
+      "aqi_mean": 164,
+      "aqi_worst": 164,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Neemrana",
+      "state": "Rajasthan",
+      "aqi_mean": 157,
+      "aqi_worst": 157,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Pali",
+      "state": "Rajasthan",
+      "aqi_mean": 121,
+      "aqi_worst": 121,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Pratapgarh",
+      "state": "Rajasthan",
+      "aqi_mean": 144,
+      "aqi_worst": 144,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Rajsamand",
+      "state": "Rajasthan",
+      "aqi_mean": 136,
+      "aqi_worst": 136,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Sawai Madhopur",
+      "state": "Rajasthan",
+      "aqi_mean": 131,
+      "aqi_worst": 131,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Sikar",
+      "state": "Rajasthan",
+      "aqi_mean": 232,
+      "aqi_worst": 232,
+      "category": "Poor"
+    },
+    {
+      "city": "Sirohi",
+      "state": "Rajasthan",
+      "aqi_mean": 128,
+      "aqi_worst": 128,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Sri Ganganagar",
+      "state": "Rajasthan",
+      "aqi_mean": 180,
+      "aqi_worst": 180,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "aqi_mean": 258,
+      "aqi_worst": 258,
+      "category": "Poor"
+    },
+    {
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "aqi_mean": 23,
+      "aqi_worst": 23,
+      "category": "Good"
+    },
+    {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "aqi_mean": 52,
+      "aqi_worst": 97,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Cuddalore",
+      "state": "Tamil Nadu",
+      "aqi_mean": 40,
+      "aqi_worst": 40,
+      "category": "Good"
+    },
+    {
+      "city": "Gummidipoondi",
+      "state": "Tamil Nadu",
+      "aqi_mean": 93,
+      "aqi_worst": 93,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Perundurai",
+      "state": "Tamil Nadu",
+      "aqi_mean": 52,
+      "aqi_worst": 52,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Thoothukudi",
+      "state": "Tamil Nadu",
+      "aqi_mean": 31,
+      "aqi_worst": 31,
+      "category": "Good"
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "aqi_mean": 61,
+      "aqi_worst": 76,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Agartala",
+      "state": "Tripura",
+      "aqi_mean": 110,
+      "aqi_worst": 110,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 185,
+      "aqi_worst": 269,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Anpara",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 322,
+      "aqi_worst": 322,
+      "category": "Very poor"
+    },
+    {
+      "city": "Baghpat",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 249,
+      "aqi_worst": 249,
+      "category": "Poor"
+    },
+    {
+      "city": "Baraut",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 226,
+      "aqi_worst": 226,
+      "category": "Poor"
+    },
+    {
+      "city": "Bareilly",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 103,
+      "aqi_worst": 135,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Bulandshahr",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 251,
+      "aqi_worst": 251,
+      "category": "Poor"
+    },
+    {
+      "city": "Fatehpur Sikri",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 173,
+      "aqi_worst": 173,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Firozabad",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 147,
+      "aqi_worst": 157,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Gajraula",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 286,
+      "aqi_worst": 286,
+      "category": "Poor"
+    },
+    {
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 299,
+      "aqi_worst": 363,
+      "category": "Poor"
+    },
+    {
+      "city": "Gorakhpur",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 117,
+      "aqi_worst": 117,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Greater Noida",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 256,
+      "aqi_worst": 298,
+      "category": "Poor"
+    },
+    {
+      "city": "Hapur",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 186,
+      "aqi_worst": 186,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Jhansi",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 99,
+      "aqi_worst": 99,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 190,
+      "aqi_worst": 244,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Khora",
+      "state": "Uttar Pradesh",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Khurja",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 253,
+      "aqi_worst": 253,
+      "category": "Poor"
+    },
+    {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 160,
+      "aqi_worst": 214,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Mathura",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 105,
+      "aqi_worst": 105,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 301,
+      "aqi_worst": 328,
+      "category": "Very poor"
+    },
+    {
+      "city": "Modinagar",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 259,
+      "aqi_worst": 259,
+      "category": "Poor"
+    },
+    {
+      "city": "Moradabad",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 211,
+      "aqi_worst": 252,
+      "category": "Poor"
+    },
+    {
+      "city": "Muzaffarnagar",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 208,
+      "aqi_worst": 243,
+      "category": "Poor"
+    },
+    {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 286,
+      "aqi_worst": 373,
+      "category": "Poor"
+    },
+    {
+      "city": "Prayagraj",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 151,
+      "aqi_worst": 191,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Raebareli",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 218,
+      "aqi_worst": 218,
+      "category": "Poor"
+    },
+    {
+      "city": "Shamli",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 172,
+      "aqi_worst": 172,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 195,
+      "aqi_worst": 226,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Vrindavan",
+      "state": "Uttar Pradesh",
+      "aqi_mean": 109,
+      "aqi_worst": 124,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "aqi_mean": 136,
+      "aqi_worst": 136,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Kashipur",
+      "state": "Uttarakhand",
+      "aqi_mean": null,
+      "aqi_worst": null,
+      "category": null
+    },
+    {
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "aqi_mean": 101,
+      "aqi_worst": 101,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Asansol",
+      "state": "West Bengal",
+      "aqi_mean": 151,
+      "aqi_worst": 197,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Barrackpore",
+      "state": "West Bengal",
+      "aqi_mean": 95,
+      "aqi_worst": 95,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "aqi_mean": 95,
+      "aqi_worst": 102,
+      "category": "Satisfactory"
+    },
+    {
+      "city": "Haldia",
+      "state": "West Bengal",
+      "aqi_mean": 121,
+      "aqi_worst": 121,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Howrah",
+      "state": "West Bengal",
+      "aqi_mean": 157,
+      "aqi_worst": 260,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "aqi_mean": 101,
+      "aqi_worst": 132,
+      "category": "Moderately polluted"
+    },
+    {
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "aqi_mean": 88,
+      "aqi_worst": 88,
+      "category": "Satisfactory"
+    }
+  ],
+  "top_cities": [
+    {
+      "city": "Panchgaon",
+      "state": "Haryana",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 344,
+      "aqi_worst": 344,
+      "category": "Very poor",
+      "worst_station": {
+        "id": "haryana-panchgaon-amity-university-panchgaon-iitm",
+        "name": "Amity University, Panchgaon - IITM",
+        "aqi": 344,
+        "dominant": "PM2.5"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Anpara",
+      "state": "Uttar Pradesh",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 322,
+      "aqi_worst": 322,
+      "category": "Very poor",
+      "worst_station": {
+        "id": "uttar-pradesh-anpara-atp-colony-anpara-uppcb",
+        "name": "ATP Colony, Anpara - UPPCB",
+        "aqi": 322,
+        "dominant": "PM2.5"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Khairthal",
+      "state": "Rajasthan",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 317,
+      "aqi_worst": 317,
+      "category": "Very poor",
+      "worst_station": {
+        "id": "rajasthan-khairthal-new-anaj-mandi-khairthal-rspcb",
+        "name": "New Anaj Mandi, Khairthal - RSPCB",
+        "aqi": 317,
+        "dominant": "PM2.5"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station_count": 58,
+      "valid_station_count": 58,
+      "aqi_mean": 310,
+      "aqi_worst": 395,
+      "category": "Very poor",
+      "worst_station": {
+        "id": "delhi-delhi-sirifort-delhi-cpcb",
+        "name": "Sirifort, Delhi - CPCB",
+        "aqi": 395,
+        "dominant": "PM2.5"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Bhiwani",
+      "state": "Haryana",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 307,
+      "aqi_worst": 307,
+      "category": "Very poor",
+      "worst_station": {
+        "id": "haryana-bhiwani-h-b-colony-bhiwani-hspcb",
+        "name": "H.B. Colony, Bhiwani - HSPCB",
+        "aqi": 307,
+        "dominant": "PM2.5"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "station_count": 5,
+      "valid_station_count": 5,
+      "aqi_mean": 301,
+      "aqi_worst": 328,
+      "category": "Very poor",
+      "worst_station": {
+        "id": "uttar-pradesh-meerut-sector-4c-shatabdi-nagar-meerut-uppcb",
+        "name": "Sector-4C Shatabdi Nagar, Meerut-UPPCB",
+        "aqi": 328,
+        "dominant": "PM2.5"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "station_count": 9,
+      "valid_station_count": 9,
+      "aqi_mean": 299,
+      "aqi_worst": 363,
+      "category": "Poor",
+      "worst_station": {
+        "id": "uttar-pradesh-ghaziabad-ved-vihar-loni-ghaziabad-uppcb",
+        "name": "Ved Vihar-Loni, Ghaziabad - UPPCB",
+        "aqi": 363,
+        "dominant": "PM2.5"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Dharuhera",
+      "state": "Haryana",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 293,
+      "aqi_worst": 293,
+      "category": "Poor",
+      "worst_station": {
+        "id": "haryana-dharuhera-municipal-corporation-office-dharuhera-hspcb",
+        "name": "Municipal Corporation Office, Dharuhera - HSPCB",
+        "aqi": 293,
+        "dominant": "PM2.5"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    }
+  ],
+  "cleanest_cities": [
+    {
+      "city": "Chikkaballapur",
+      "state": "Karnataka",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 19,
+      "aqi_worst": 19,
+      "category": "Good",
+      "worst_station": {
+        "id": "karnataka-chikkaballapur-chikkaballapur-rural-chikkaballapur-kspcb",
+        "name": "Chikkaballapur Rural, Chikkaballapur - KSPCB",
+        "aqi": 19,
+        "dominant": "OZONE"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 23,
+      "aqi_worst": 23,
+      "category": "Good",
+      "worst_station": {
+        "id": "sikkim-gangtok-zero-point-gici-gangtok-sspcb",
+        "name": "Zero Point GICI, Gangtok - SSPCB",
+        "aqi": 23,
+        "dominant": "PM10"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Madikeri",
+      "state": "Karnataka",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 24,
+      "aqi_worst": 24,
+      "category": "Good",
+      "worst_station": {
+        "id": "karnataka-madikeri-stuart-hill-madikeri-kspcb",
+        "name": "Stuart Hill, Madikeri - KSPCB",
+        "aqi": 24,
+        "dominant": "PM10"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 29,
+      "aqi_worst": 29,
+      "category": "Good",
+      "worst_station": {
+        "id": "puducherry-puducherry-jawahar-nagar-puducherry-ppcc",
+        "name": "Jawahar Nagar, Puducherry - PPCC",
+        "aqi": 29,
+        "dominant": "CO"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Thoothukudi",
+      "state": "Tamil Nadu",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 31,
+      "aqi_worst": 31,
+      "category": "Good",
+      "worst_station": {
+        "id": "tamil-nadu-thoothukudi-meelavittan-thoothukudi-tnpcb",
+        "name": "Meelavittan, Thoothukudi - TNPCB",
+        "aqi": 31,
+        "dominant": "OZONE"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    },
+    {
+      "city": "Chikkamagaluru",
+      "state": "Karnataka",
+      "station_count": 1,
+      "valid_station_count": 1,
+      "aqi_mean": 37,
+      "aqi_worst": 37,
+      "category": "Good",
+      "worst_station": {
+        "id": "karnataka-chikkamagaluru-kalyana-nagara-chikkamagaluru-kspcb",
+        "name": "Kalyana Nagara, Chikkamagaluru - KSPCB",
+        "aqi": 37,
+        "dominant": "CO"
+      },
+      "hour": "2026-12-03T04:30:00.000Z"
+    }
+  ],
+  "featured_stations": [
+    {
+      "id": "delhi-delhi-jahangirpuri-delhi-dpcc",
+      "name": "Jahangirpuri, Delhi - DPCC",
+      "city": "Delhi",
+      "state": "Delhi",
+      "lat": 28.73282,
+      "lon": 77.170633,
+      "hour": "2026-12-03T04:30:00.000Z",
+      "lastUpdateRaw": "03-12-2026 10:00:00",
+      "aqi": 322,
+      "category": "Very poor",
+      "dominant": "PM2.5",
+      "valid": true,
+      "pm25": 322,
+      "pm10": 225,
+      "no2": 98,
+      "so2": 21,
+      "co": 107,
+      "o3": 9,
+      "nh3": 8
+    },
+    {
+      "id": "karnataka-bengaluru-btm-layout-bengaluru-cpcb",
+      "name": "BTM Layout, Bengaluru - CPCB",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "lat": 12.9135218,
+      "lon": 77.5950804,
+      "hour": "2026-12-03T04:30:00.000Z",
+      "lastUpdateRaw": "03-12-2026 10:00:00",
+      "aqi": 108,
+      "category": "Moderately polluted",
+      "dominant": "PM10",
+      "valid": true,
+      "pm25": 59,
+      "pm10": 108,
+      "no2": 23,
+      "so2": 47,
+      "co": 57,
+      "o3": 18,
+      "nh3": 3
+    },
+    {
+      "id": "maharashtra-mumbai-navy-nagar-colaba-mumbai-iitm",
+      "name": "Navy Nagar-Colaba, Mumbai - IITM",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "lat": 18.897756,
+      "lon": 72.81332,
+      "hour": "2026-12-03T04:30:00.000Z",
+      "lastUpdateRaw": "03-12-2026 10:00:00",
+      "aqi": 159,
+      "category": "Moderately polluted",
+      "dominant": "PM2.5",
+      "valid": true,
+      "pm25": 159,
+      "pm10": 153,
+      "no2": 63,
+      "so2": 27,
+      "co": 73,
+      "o3": 13,
+      "nh3": 7
+    },
+    {
+      "id": "tamil-nadu-chennai-manali-village-chennai-tnpcb",
+      "name": "Manali Village, Chennai - TNPCB",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "lat": 13.1662,
+      "lon": 80.2584,
+      "hour": "2026-12-03T04:30:00.000Z",
+      "lastUpdateRaw": "03-12-2026 10:00:00",
+      "aqi": 38,
+      "category": "Good",
+      "dominant": "OZONE",
+      "valid": true,
+      "pm25": 21,
+      "pm10": 31,
+      "no2": 17,
+      "so2": 10,
+      "co": 36,
+      "o3": 38,
+      "nh3": 3
+    },
+    {
+      "id": "andhra-pradesh-amaravati-secretariat-amaravati-appcb",
+      "name": "Secretariat, Amaravati - APPCB",
+      "city": "Amaravati",
+      "state": "Andhra Pradesh",
+      "lat": 16.5150833,
+      "lon": 80.5181667,
+      "hour": "2026-12-03T04:30:00.000Z",
+      "lastUpdateRaw": "03-12-2026 10:00:00",
+      "aqi": 72,
+      "category": "Satisfactory",
+      "dominant": "PM10",
+      "valid": true,
+      "pm25": 30,
+      "pm10": 72,
+      "no2": 25,
+      "so2": 2,
+      "co": 26,
+      "o3": 36,
+      "nh3": 4
+    }
+  ]
+}
