@@ -19,3 +19,10 @@ Append-only record of design, architecture, build, and quality-gate decisions.
 ## 2026-12-03 — Task 1.5 Storage & Cron
 
 - **Postgres Live Run Pending Owner Input 1:** `db/schema.sql`, `ingest/store.js`, `ingest/run.js`, `.github/workflows/ingest.yml` (`cron: '23 * * * *'`), and `test/upsert.test.js` implemented and verified against the in-memory SQL adapter (no local Docker/Postgres on build host). Live `node ingest/run.js` against Supabase/Neon Postgres awaits Owner input 1 (`DATABASE_URL`).
+
+## 2026-12-03 — Quality Gates & Verification Audit (Task 1.7)
+
+- **no-ai-slop attempt 1:** STARTED
+- **no-ai-slop-writing attempt 1:** STARTED
+- **security-review attempt 1:** STARTED
+- **prod-bug-auditor attempt 1:** STARTED
