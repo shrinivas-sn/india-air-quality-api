@@ -1,0 +1,25 @@
+{
+  "name": "india-air-quality-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, keyless REST API for CPCB/SPCB continuous air quality stations in India with computed National AQI and hourly history.",
+  "scripts": {
+    "ingest": "node ingest/run.js",
+    "test": "node --test \"test/**/*.test.js\" \"backend/test/**/*.test.js\"",
+    "test:backend": "node --test \"backend/test/**/*.test.js\"",
+    "start": "node backend/src/index.js",
+    "build": "cd frontend && npm ci --no-audit --no-fund && npm run build",
+    "test:frontend": "npm --prefix frontend test",
+    "verify": "npm test && npm run test:frontend && npm run build && npm --prefix frontend run test:build && npm --prefix frontend run verify:seo"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.1",
+    "pg": "^8.16.3"
+  }
+}
