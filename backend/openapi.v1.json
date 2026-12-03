@@ -1,0 +1,88 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "India Air Quality API",
+    "version": "1.0.0",
+    "description": "Free, keyless REST API for CPCB/SPCB continuous air quality monitoring stations across India, providing computed National AQI, dominant pollutant, city roll-ups, and hourly history.",
+    "license": {
+      "name": "Government Open Data License - India (GODL)",
+      "url": "https://data.gov.in/government-open-data-license-india"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://india-air-quality-api.vercel.app",
+      "description": "Production server (Vercel bom1)"
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "API health and dataset freshness",
+        "responses": {
+          "200": { "description": "Operational metadata and latest fetched timestamp" }
+        }
+      }
+    },
+    "/v1/stations": {
+      "get": {
+        "summary": "List CPCB/SPCB air quality monitoring stations",
+        "parameters": [
+          { "name": "state", "in": "query", "schema": { "type": "string" } },
+          { "name": "city", "in": "query", "schema": { "type": "string" } },
+          { "name": "q", "in": "query", "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 100 } }
+        ],
+        "responses": {
+          "200": { "description": "Station directory list" },
+          "404": { "description": "Unknown state or city with valid options" }
+        }
+      }
+    },
+    "/v1/aqi/latest": {
+      "get": {
+        "summary": "Latest hourly readings and computed National AQI per station",
+        "parameters": [
+          { "name": "station", "in": "query", "schema": { "type": "string" } },
+          { "name": "city", "in": "query", "schema": { "type": "string" } },
+          { "name": "state", "in": "query", "schema": { "type": "string" } },
+          { "name": "category", "in": "query", "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 100 } }
+        ],
+        "responses": {
+          "200": { "description": "Latest station AQI readings and CPCB sub-indices" },
+          "404": { "description": "Unknown station, city, state, or category" }
+        }
+      }
+    },
+    "/v1/aqi/history": {
+      "get": {
+        "summary": "Hourly AQI and sub-index history for a single station (max 31 days)",
+        "parameters": [
+          { "name": "station", "in": "query", "required": true, "schema": { "type": "string" } },
+          { "name": "from", "in": "query", "schema": { "type": "string", "format": "date-time" } },
+          { "name": "to", "in": "query", "schema": { "type": "string", "format": "date-time" } }
+        ],
+        "responses": {
+          "200": { "description": "Chronological station-hour series" },
+          "400": { "description": "Missing station or range exceeding 31 days" },
+          "404": { "description": "Unknown station" }
+        }
+      }
+    },
+    "/v1/cities": {
+      "get": {
+        "summary": "City-level AQI roll-ups (mean and worst valid station)",
+        "parameters": [
+          { "name": "state", "in": "query", "schema": { "type": "string" } },
+          { "name": "q", "in": "query", "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 100 } }
+        ],
+        "responses": {
+          "200": { "description": "City roll-ups" },
+          "404": { "description": "Unknown state" }
+        }
+      }
+    }
+  }
+}
