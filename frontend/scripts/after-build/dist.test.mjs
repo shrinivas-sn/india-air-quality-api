@@ -19,6 +19,7 @@ test('dist contains prerendered pages and 404.html with filled #root and noindex
     'about/index.html',
     'guides/cpcb-naqi-subindex-aggregation/index.html',
     'guides/querying-city-rollups-and-station-history/index.html',
+    'guides/filtering-stations-by-state-and-aqi-category/index.html',
     '404.html',
   ];
 

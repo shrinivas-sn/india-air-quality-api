@@ -103,4 +103,31 @@ export const GUIDES = [
       },
     ],
   },
+  {
+    id: 'filtering-stations-by-state-and-aqi-category',
+    title: 'Filtering Monitoring Stations by State, City, and Category',
+    seoTitle: 'Station Filter & Category Guide — India Air Quality API',
+    summary:
+      'Use /v1/stations and /v1/aqi/latest category filters to find worst-hit CAAQMS monitors across 30 Indian states.',
+    date: '2026-12-03',
+    readTime: '3 min read',
+    sections: [
+      {
+        heading: 'Listing CAAQMS station metadata',
+        paragraphs: [
+          'Call GET /v1/stations with state, city, or free-text q parameters to discover station IDs before charting historical series or filtering by NAQI band.',
+          'All station coordinates and names originate directly from the official CPCB data.gov.in resource 3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69. This service does not include citizen or private sensor networks outside official CPCB/SPCB CAAQMS stations.',
+        ],
+        code: `curl -s "https://india-air-quality-api.vercel.app/v1/stations?state=Karnataka&limit=3"`,
+      },
+      {
+        heading: 'Filtering /v1/aqi/latest by NAQI category',
+        paragraphs: [
+          'Pass category=Good, Satisfactory, Moderate, Poor, Very poor, or Severe to narrow live station readings across cities without post-processing.',
+          'Unknown category names return HTTP 404 NOT_FOUND listing every valid category name.',
+        ],
+        code: `curl -s "https://india-air-quality-api.vercel.app/v1/aqi/latest?category=Very%20poor&limit=3"`,
+      },
+    ],
+  },
 ];
