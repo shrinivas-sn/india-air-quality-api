@@ -33,4 +33,6 @@ jobs:
         env:
           DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          INGEST_RELAY_SECRET: ${{ secrets.INGEST_RELAY_SECRET }}
+          DATA_GOV_RELAY_URL: ${{ vars.DATA_GOV_RELAY_URL || (secrets.INGEST_RELAY_SECRET != '' && 'https://india-air-quality-api.vercel.app/api/data-gov' || '') }}
         run: node ingest/run.js

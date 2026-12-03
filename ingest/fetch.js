@@ -136,6 +136,7 @@ async function fetchPageWithRetry(url, fetchImpl) {
 export async function fetchAllFeedRows({
   apiKey = process.env.DATA_GOV_API_KEY,
   relayUrl = process.env.DATA_GOV_RELAY_URL,
+  relaySecret = process.env.INGEST_RELAY_SECRET,
   fetchImpl = fetch,
 } = {}) {
   if (!apiKey) {
@@ -150,7 +151,12 @@ export async function fetchAllFeedRows({
     const target = relayUrl
       ? `${relayUrl}?resource=${RESOURCE_ID}&offset=${offset}&limit=${PAGE_LIMIT}`
       : `${DATA_GOV_BASE}?api-key=${encodeURIComponent(apiKey)}&format=json&limit=${PAGE_LIMIT}&offset=${offset}`;
-    const headers = relayUrl ? { "x-api-key": apiKey } : undefined;
+    const headers = relayUrl
+      ? {
+          "x-data-gov-api-key": apiKey,
+          ...(relaySecret ? { authorization: `Bearer ${relaySecret}` } : {}),
+        }
+      : undefined;
     const data = await fetchPageWithRetry(target, (u) =>
       fetchImpl(u, { headers, signal: AbortSignal.timeout(15000) })
     );
