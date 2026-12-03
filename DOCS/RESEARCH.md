@@ -67,3 +67,8 @@ Storage: Supabase or Postgres, storing one row per station-hour (computed AQI pl
 | 7 | Value over file | pass: computed NAQI and history |
 
 ## Verdict: go
+
+## Build-time data verification addendum (2026-12-03)
+
+- Full feed fetch (`offset=0..3000`, `limit=1000`) on 2026-12-03T10:47 IST returned `3,941` rows across `563` distinct stations, `288` distinct cities, and `30` distinct states/UTs (`newest last_update: 03-12-2026 10:00:00`).
+- Inspection of `data.gov.in` catalog metadata (`datafile`: `data_aqi_cpcb.xml`, `<Pollutant_Index>`), live value distributions (`CO` p50=43, max=177, all integers), and side-by-side comparison with `airquality.cpcb.gov.in` at `03Dec2026, 10:00 AM` (`Delhi=310`, `Bengaluru=76`, `Amaravati=72`, `Anantapur=72`) confirms `3b01bcb8` publishes CPCB's per-pollutant **AQI sub-indices** (0–500), not raw physical concentrations. Station AQI is `max(sub_index)` over valid pollutants (`>=3` pollutants including `PM2.5` or `PM10`).
