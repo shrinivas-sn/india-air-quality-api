@@ -45,7 +45,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
-        "pr": null,
+        "pr": 9819,
         "row": {
           "title": "India Air Quality",
           "url": "https://india-air-quality-api.vercel.app/docs",
