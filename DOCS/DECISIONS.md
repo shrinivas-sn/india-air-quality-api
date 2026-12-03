@@ -15,3 +15,7 @@ Append-only record of design, architecture, build, and quality-gate decisions.
 
 - **Build Skill:** Using `executing-plans` with `test-driven-development` (in-session sequential execution, tests written before implementation, small commits on `main`).
 - **CPCB Minimum Pollutant Rule Confirmed:** Official CPCB `About_AQI.pdf` and CPCB live portal behaviour (verified on Bengaluru's 9 stations) confirm `valid` requires `>= 3` valid pollutants AND at least one of `PM2.5` or `PM10`.
+
+## 2026-12-03 — Task 1.5 Storage & Cron
+
+- **Postgres Live Run Pending Owner Input 1:** `db/schema.sql`, `ingest/store.js`, `ingest/run.js`, `.github/workflows/ingest.yml` (`cron: '23 * * * *'`), and `test/upsert.test.js` implemented and verified against the in-memory SQL adapter (no local Docker/Postgres on build host). Live `node ingest/run.js` against Supabase/Neon Postgres awaits Owner input 1 (`DATABASE_URL`).
