@@ -61,28 +61,10 @@ export default function Layout({ children }) {
               </p>
             </div>
             <nav className="footer-nav" aria-label="Footer navigation">
-              <p className="footer-nav-heading">Resources</p>
-              <ul className="footer-nav-list">
-                <li>
-                  <Link to="/about">About &amp; contact</Link>
-                </li>
-                <li>
-                  <Link to="/docs">API Docs</Link>
-                </li>
-                <li>
-                  <Link to="/guides">Guides</Link>
-                </li>
-                <li>
-                  <Link to="/status">Status</Link>
-                </li>
-                {project.repo ? (
-                  <li>
-                    <a href={project.repo} target="_blank" rel="noopener noreferrer">
-                      Source on GitHub
-                    </a>
-                  </li>
-                ) : null}
-              </ul>
+              <Link to="/about">About &amp; contact</Link>
+              <a href={project.repo} target="_blank" rel="noopener noreferrer">
+                Source on GitHub
+              </a>
             </nav>
           </div>
         </div>
