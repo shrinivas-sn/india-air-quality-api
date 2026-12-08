@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "size": null,
+  "size_reason": null,
+  "profiles": [
+    "base"
+  ],
+  "skips": {},
+  "na": {},
+  "locks": {},
+  "approvals": {
+    "plan": null,
+    "design": null,
+    "result": null
+  },
+  "job": {
+    "kind": "fix",
+    "reason": "Measure air quality and address parser first, then fix what loses rows, test first.",
+    "start": "38f3af846853d9779efcb1c90d73cc88459a0313",
+    "at": "2026-12-08T02:37:18.438Z",
+    "plan_at_start": "59bcdbefd6e5adad82a27ad8a5df03809c40af2429b98485dacfe1162797d276"
+  },
+  "tiny": {
+    "at": "2026-12-08T02:37:16.767Z",
+    "start": "38f3af846853d9779efcb1c90d73cc88459a0313",
+    "kind": "fix",
+    "commands": {
+      "test": "npm test",
+      "build": null
+    },
+    "baseline": {
+      "test": {
+        "exit": 0,
+        "fail": []
+      },
+      "build": null
+    },
+    "done": null,
+    "escalated": null
+  },
+  "tiny_commands": {
+    "test": "npm test",
+    "build": null
+  }
+}

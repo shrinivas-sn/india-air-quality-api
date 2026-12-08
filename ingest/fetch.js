@@ -5,7 +5,9 @@ import { normalisePollutantKey, parseReading, stationAqi } from "./naqi.js";
 
 const RESOURCE_ID = "3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69";
 const DATA_GOV_BASE = `https://api.data.gov.in/resource/${RESOURCE_ID}`;
-const PAGE_LIMIT = 1000;
+// More rows than the feed has (3,969 on 2026-12-08), so it comes in one request. data.gov.in does not
+// keep one row order between requests: pages of 1,000 lost 10 to 36 rows a run.
+const FEED_LIMIT = 10000;
 const MAX_RETRIES = 3;
 const RETRY_DELAY_MS = 2000;
 
@@ -132,7 +134,7 @@ async function fetchPageWithRetry(url, fetchImpl) {
   throw lastErr;
 }
 
-/** Fetches all paginated rows from data.gov.in (or optional relay URL). */
+/** Fetches the whole feed from data.gov.in (or optional relay URL) in one request. */
 export async function fetchAllFeedRows({
   apiKey = process.env.DATA_GOV_API_KEY,
   relayUrl = process.env.DATA_GOV_RELAY_URL,
@@ -143,31 +145,24 @@ export async function fetchAllFeedRows({
     throw new Error("DATA_GOV_API_KEY is required");
   }
 
-  const rows = [];
-  let updatedDate = null;
-  let offset = 0;
-
-  while (true) {
-    const target = relayUrl
-      ? `${relayUrl}?resource=${RESOURCE_ID}&offset=${offset}&limit=${PAGE_LIMIT}`
-      : `${DATA_GOV_BASE}?api-key=${encodeURIComponent(apiKey)}&format=json&limit=${PAGE_LIMIT}&offset=${offset}`;
-    const headers = relayUrl
-      ? {
-          "x-data-gov-api-key": apiKey,
-          ...(relaySecret ? { authorization: `Bearer ${relaySecret}` } : {}),
-        }
-      : undefined;
-    const data = await fetchPageWithRetry(target, (u) =>
-      fetchImpl(u, { headers, signal: AbortSignal.timeout(15000) })
-    );
-    if (!updatedDate && data.updated_date) updatedDate = data.updated_date;
-    const batch = Array.isArray(data.records) ? data.records : [];
-    rows.push(...batch);
-    if (batch.length < PAGE_LIMIT) break;
-    offset += PAGE_LIMIT;
+  const target = relayUrl
+    ? `${relayUrl}?resource=${RESOURCE_ID}&offset=0&limit=${FEED_LIMIT}`
+    : `${DATA_GOV_BASE}?api-key=${encodeURIComponent(apiKey)}&format=json&limit=${FEED_LIMIT}&offset=0`;
+  const headers = relayUrl
+    ? {
+        "x-data-gov-api-key": apiKey,
+        ...(relaySecret ? { authorization: `Bearer ${relaySecret}` } : {}),
+      }
+    : undefined;
+  const data = await fetchPageWithRetry(target, (u) =>
+    fetchImpl(u, { headers, signal: AbortSignal.timeout(15000) })
+  );
+  const rows = Array.isArray(data.records) ? data.records : [];
+  if (!(rows.length >= Number(data.total))) {
+    throw new Error(`Incomplete data.gov.in feed: ${rows.length} of ${data.total} rows`);
   }
 
-  return { rows, updatedDate };
+  return { rows, updatedDate: data.updated_date || null };
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
