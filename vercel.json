@@ -8,6 +8,9 @@
     "api/index.js": {
       "includeFiles": "data/**",
       "maxDuration": 15
+    },
+    "api/data-gov.js": {
+      "maxDuration": 30
     }
   },
   "rewrites": [

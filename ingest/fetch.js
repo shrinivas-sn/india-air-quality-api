@@ -8,8 +8,8 @@ const DATA_GOV_BASE = `https://api.data.gov.in/resource/${RESOURCE_ID}`;
 // More rows than the feed has (3,969 on 2026-12-08), so it comes in one request. data.gov.in does not
 // keep one row order between requests: pages of 1,000 lost 10 to 36 rows a run.
 const FEED_LIMIT = 10000;
-const MAX_RETRIES = 3;
-const RETRY_DELAY_MS = 2000;
+const MAX_RETRIES = 4;
+const RETRY_DELAY_MS = 5000; // grows: 5s, 10s, 15s
 
 /** Collapses repeated whitespace and trims edges for station/city/state names. */
 export function normaliseName(value) {
@@ -127,7 +127,7 @@ async function fetchPageWithRetry(url, fetchImpl) {
     } catch (err) {
       lastErr = err;
       if (attempt < MAX_RETRIES) {
-        await new Promise((r) => setTimeout(r, RETRY_DELAY_MS));
+        await new Promise((r) => setTimeout(r, RETRY_DELAY_MS * attempt));
       }
     }
   }
@@ -155,7 +155,7 @@ export async function fetchAllFeedRows({
       }
     : undefined;
   const data = await fetchPageWithRetry(target, (u) =>
-    fetchImpl(u, { headers, signal: AbortSignal.timeout(15000) })
+    fetchImpl(u, { headers, signal: AbortSignal.timeout(35000) })
   );
   const rows = Array.isArray(data.records) ? data.records : [];
   if (!(rows.length >= Number(data.total))) {

@@ -88,7 +88,7 @@ export default async function handler(req, res) {
 
   try {
     const upstreamRes = await fetch(upstreamUrl.toString(), {
-      signal: AbortSignal.timeout(12000),
+      signal: AbortSignal.timeout(25000),
     });
     if (!upstreamRes.ok) {
       return res.status(502).json({
