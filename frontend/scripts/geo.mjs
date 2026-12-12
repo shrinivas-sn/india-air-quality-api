@@ -51,6 +51,13 @@ export function buildWebApiGraph({ identity, manifest }) {
         termsOfService: repo ? `${repo}/blob/main/LICENSE` : `${portal}/about`,
         provider: { '@id': p.id },
       },
+      {
+        '@type': 'WebSite',
+        '@id': `${portal}/#website`,
+        url: portal,
+        name: project.name,
+        publisher: { '@id': p.id },
+      },
     ],
   };
 }
