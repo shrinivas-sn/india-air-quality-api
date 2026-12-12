@@ -1,3 +1,5 @@
+import snapshot from '../generated/snapshot.json';
+
 export const GUIDES = [
   {
     id: 'cpcb-naqi-subindex-aggregation',
@@ -127,6 +129,39 @@ export const GUIDES = [
           'Unknown category names return HTTP 404 NOT_FOUND listing every valid category name.',
         ],
         code: `curl -s "https://india-air-quality-api.vercel.app/v1/aqi/latest?category=Very%20poor&limit=3"`,
+      },
+    ],
+  },
+  {
+    id: 'cpcb-api-key-free-alternative',
+    title: 'CPCB API and API Key: Getting India Air Quality Data',
+    seoTitle: 'CPCB API Key: How to Get India AQI Data (Free Option)',
+    summary: `How the official CPCB data.gov.in feed works, why it asks for an API key, and how to query ${snapshot.meta.station_count} hourly stations across ${snapshot.meta.city_count} cities free with no key.`,
+    date: '2026-12-12',
+    readTime: '4 min read',
+    sections: [
+      {
+        heading: 'Does CPCB have an official API and API key?',
+        paragraphs: [
+          'The Central Pollution Control Board (CPCB) publishes hourly CAAQMS monitoring station readings on India\'s Open Government Data portal (https://www.data.gov.in/resource/real-time-air-quality-index-various-locations, checked 12/12/2026) under the dataset "Real time Air Quality Index from various locations" (resource 3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69).',
+          'To call api.data.gov.in directly, you must create a data.gov.in account, generate a personal api-key from your profile, and pass ?api-key=YOUR_KEY&format=json on every request. The raw feed returns one row per station per pollutant for the latest available hour, without computed aggregate National AQI, city roll-ups, or multi-month history.',
+        ],
+        code: `curl -s "https://api.data.gov.in/resource/3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69?api-key=YOUR_API_KEY&format=json&limit=5"`,
+      },
+      {
+        heading: 'Keyless alternative for hourly CPCB AQI and city roll-ups',
+        paragraphs: [
+          `This API ingests that same CPCB/SPCB feed every hour across ${snapshot.meta.station_count} stations in ${snapshot.meta.city_count} cities (${snapshot.meta.state_count} states and UTs), checks the CPCB 3-pollutant validity rule (requiring PM2.5 or PM10), computes aggregate National AQI and dominant pollutant, and exposes everything via JSON with no API key.`,
+          'Readings are hourly snapshots (not a live second-by-second stream) retained for 180 days in Postgres, with CORS enabled (Access-Control-Allow-Origin: *) and attribution to data.gov.in under GODL.',
+        ],
+        code: `curl -s "https://india-air-quality-api.vercel.app/v1/aqi/latest?city=Delhi&limit=3"`,
+      },
+      {
+        heading: 'Comparing the raw data.gov.in endpoint vs /v1 routes',
+        paragraphs: [
+          'Use data.gov.in directly if you specifically need raw per-pollutant rows straight from OGD. Use GET /v1/aqi/latest for station NAQI, GET /v1/cities for city mean and worst station roll-ups, and GET /v1/aqi/history?station=<id> for up to 31 days of hourly history per request.',
+        ],
+        code: `curl -s "https://india-air-quality-api.vercel.app/v1/cities?state=Karnataka"`,
       },
     ],
   },
