@@ -4,6 +4,11 @@ export const PAGE_META = {
     description:
       'Free air quality index (AQI) API for India with no API key: live CPCB station readings, National AQI, city averages and hourly history as JSON.',
   },
+  '/aqi-by-city': {
+    title: 'AQI by City in India — Hourly CPCB Readings',
+    description:
+      'Hourly air quality index (AQI) for Indian cities from CPCB and state board stations: average and worst station per city. Free.',
+  },
   '/docs': {
     title: 'API Docs — India Air Quality API (/v1)',
     description:

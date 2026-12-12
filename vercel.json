@@ -17,6 +17,7 @@
     { "source": "/health", "destination": "/api/index.js" },
     { "source": "/v1", "destination": "/api/index.js" },
     { "source": "/v1/(.*)", "destination": "/api/index.js" },
+    { "source": "/aqi-by-city", "destination": "/aqi-by-city/index.html" },
     { "source": "/docs", "destination": "/docs/index.html" },
     { "source": "/playground", "destination": "/playground/index.html" },
     { "source": "/status", "destination": "/status/index.html" },

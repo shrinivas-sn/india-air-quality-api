@@ -84,7 +84,10 @@ export default function HomePage() {
         </div>
 
         <div className="hero-actions">
-          <Link to="/playground" className="btn-primary">
+          <Link to="/aqi-by-city" className="btn-primary">
+            AQI by City
+          </Link>
+          <Link to="/playground" className="btn-secondary">
             Open Playground
           </Link>
           <Link to="/docs" className="btn-secondary">

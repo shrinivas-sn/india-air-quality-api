@@ -72,6 +72,7 @@ const plain = (html) =>
 test('SSR renders every primary route cleanly with one h1 and real snapshot counts', () => {
   const checks = [
     { route: '/', expected: String(snap.meta.station_count) },
+    { route: '/aqi-by-city', expected: 'AQI by city in India (hourly, from CPCB stations)' },
     { route: '/docs', expected: 'API Documentation' },
     { route: '/playground', expected: 'Interactive API Playground' },
     { route: '/guides', expected: 'Air Quality API Guides' },

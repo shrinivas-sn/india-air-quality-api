@@ -3,6 +3,7 @@ import { Route, Routes } from 'react-router-dom';
 import ErrorBoundary from './components/ErrorBoundary';
 import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
+import AqiByCityPage from './pages/AqiByCityPage';
 import DocsPage from './pages/DocsPage';
 import PlaygroundPage from './pages/PlaygroundPage';
 import GuidesIndexPage from './pages/GuidesIndexPage';
@@ -17,6 +18,7 @@ export function AppContent() {
       <ErrorBoundary>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/aqi-by-city" element={<AqiByCityPage />} />
           <Route path="/docs" element={<DocsPage />} />
           <Route path="/playground" element={<PlaygroundPage />} />
           <Route path="/guides" element={<GuidesIndexPage />} />

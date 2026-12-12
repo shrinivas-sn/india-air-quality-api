@@ -49,6 +49,7 @@ try {
   const buildDate = new Date().toISOString().slice(0, 10);
   const mainPages = [
     { route: '/', file: path.join(distDir, 'index.html'), includeWebApi: true },
+    { route: '/aqi-by-city', file: path.join(distDir, 'aqi-by-city', 'index.html'), breadcrumbLabel: 'AQI by City' },
     { route: '/docs', file: path.join(distDir, 'docs', 'index.html'), includeWebApi: true, breadcrumbLabel: 'API Documentation' },
     { route: '/playground', file: path.join(distDir, 'playground', 'index.html'), breadcrumbLabel: 'API Playground' },
     { route: '/guides', file: path.join(distDir, 'guides', 'index.html'), breadcrumbLabel: 'Guides' },
