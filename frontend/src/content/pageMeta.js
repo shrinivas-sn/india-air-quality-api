@@ -1,8 +1,8 @@
 export const PAGE_META = {
   '/': {
-    title: 'India Air Quality API: CPCB Stations & NAQI',
+    title: 'Free AQI API for India — CPCB Air Quality, No Key',
     description:
-      'Free, keyless REST API for Indian CPCB air quality stations, computed National AQI, dominant pollutants, city roll-ups, and hourly history.',
+      'Free air quality index (AQI) API for India with no API key: live CPCB station readings, National AQI, city averages and hourly history as JSON.',
   },
   '/docs': {
     title: 'API Docs — India Air Quality API (/v1)',

@@ -57,7 +57,7 @@ export default function HomePage() {
   return (
     <div className="page-stack">
       <section className="hero card">
-        <h1>India Air Quality API</h1>
+        <h1>Free AQI API for India (CPCB data, no API key)</h1>
         <p className="hero-lead">
           Query {snapshot.meta.station_count} CPCB/SPCB continuous air quality stations across{' '}
           {snapshot.meta.city_count} Indian cities with computed National AQI, dominant pollutant,
