@@ -53,7 +53,7 @@ export function createApp(options = {}) {
           standardHeaders: false,
           legacyHeaders: false,
           handler: (req, res) =>
-            res.status(429).json({
+            res.set('Retry-After', String(Math.ceil((req.rateLimit.resetTime - Date.now()) / 1000))).status(429).json({
               success: false,
               error: {
                 code: "RATE_LIMITED",
