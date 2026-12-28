@@ -106,7 +106,7 @@ test("GET /v1/aqi/history validates required station and 31-day cap", async () =
     assert.equal(tooWideJson.error.code, "INVALID_RANGE");
 
     const okRes = await fetch(
-      `${baseUrl}/v1/aqi/history?station=${encodeURIComponent(stationId)}`
+      `${baseUrl}/v1/aqi/history?station=${encodeURIComponent(stationId)}&from=2026-11-26T00:00:00Z&to=2026-12-03T23:00:00Z`
     );
     assert.equal(okRes.status, 200);
     const okJson = await okRes.json();
