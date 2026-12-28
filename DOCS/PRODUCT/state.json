@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "size": null,
-  "size_reason": null,
+  "size": "small",
+  "size_reason": "escalated from tiny: touches vercel.json",
   "profiles": [
     "base"
   ],
@@ -14,41 +14,43 @@
     "result": null
   },
   "job": {
-    "kind": "fix",
-    "reason": "Measure air quality and address parser first, then fix what loses rows, test first.",
-    "start": "38f3af846853d9779efcb1c90d73cc88459a0313",
-    "at": "2026-12-08T02:37:18.438Z",
+    "kind": "change",
+    "reason": "go ahead complete whatever thework you are saying is to do (longer air quality cache to cut Vercel CPU)",
+    "start": "78cafabc4e646c246b5eb59f58524561de94d14e",
+    "at": "2026-12-28T08:53:22.808Z",
     "plan_at_start": "59bcdbefd6e5adad82a27ad8a5df03809c40af2429b98485dacfe1162797d276"
   },
+  "tiny_commands": {
+    "test": "npm test",
+    "build": null
+  },
   "tiny": {
-    "at": "2026-12-08T02:37:16.767Z",
-    "start": "38f3af846853d9779efcb1c90d73cc88459a0313",
-    "kind": "fix",
+    "at": "2026-12-28T08:53:20.645Z",
+    "start": "78cafabc4e646c246b5eb59f58524561de94d14e",
+    "kind": "change",
     "commands": {
       "test": "npm test",
       "build": null
     },
     "baseline": {
       "test": {
-        "exit": 0,
-        "fail": []
+        "exit": 1,
+        "fail": [
+          "not ok 4 - GET /v1/aqi/history validates required station and 31-day cap"
+        ]
       },
       "build": null
     },
-    "done": {
-      "at": "2026-12-08T02:37:53.230Z",
-      "files": 3,
-      "lines": 49,
-      "test_lines": 65,
-      "minutes": 0.6,
-      "first_commit_minutes": 0.6,
-      "questions": 0,
-      "tests": "pass"
-    },
-    "escalated": null
+    "done": null,
+    "escalated": {
+      "at": "2026-12-28T08:53:30.080Z",
+      "why": "touches vercel.json"
+    }
   },
-  "tiny_commands": {
-    "test": "npm test",
-    "build": null
+  "parked": {
+    "reason": "One-line cache header change in vercel.json escalated by path rule; owner approved push and deploy on 28/12, no product record written for it",
+    "until": null,
+    "at": "2026-12-28T08:53:50.679Z",
+    "head": "7e4336b786e05ed14d009ea992e186f7ca001ef0"
   }
 }
