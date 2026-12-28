@@ -1,3 +1,4 @@
+import Credit from './Credit';
 import RelatedApis from './RelatedApis';
 import React from 'react';
 import { Link, NavLink } from 'react-router-dom';
@@ -42,6 +43,7 @@ export default function Layout({ children }) {
 
       <main className="container main-content">{children}</main>
 
+      <Credit />
       <RelatedApis />
       <footer className="site-footer">
         <div className="container footer-inner">
