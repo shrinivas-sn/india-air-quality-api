@@ -3,8 +3,11 @@ import fs from "node:fs";
 import net from "node:net";
 import path from "node:path";
 
-const fallbackResolver = new dns.Resolver();
-fallbackResolver.setServers(["1.1.1.1", "8.8.8.8"]);
+// Cloudflare Workers has its own DNS and sockets; the fallback below is for local machines.
+export const onWorkers = globalThis.navigator?.userAgent === "Cloudflare-Workers";
+
+const fallbackResolver = onWorkers ? null : new dns.Resolver();
+fallbackResolver?.setServers(["1.1.1.1", "8.8.8.8"]);
 
 /**
  * Resolve hostnames via OS DNS first, falling back to public resolvers when
@@ -42,7 +45,7 @@ export function createPgPoolConfig(connectionString, extra = {}) {
   return {
     connectionString,
     ssl: isLocal ? false : { rejectUnauthorized: false },
-    stream: () => {
+    stream: onWorkers ? undefined : () => {
       const socket = new net.Socket();
       const origConnect = socket.connect.bind(socket);
       socket.connect = (...args) => {

@@ -5,7 +5,7 @@ import pg from "pg";
 import { attachDatabasePool } from "@vercel/functions";
 import { NAQI_CATEGORIES } from "../../ingest/naqi.js";
 import { createMemoryStore, createPostgresStore } from "../../ingest/store.js";
-import { createPgPoolConfig } from "./env.js";
+import { createPgPoolConfig, onWorkers } from "./env.js";
 
 const MAX_HISTORY_DAYS = 31;
 const MAX_QUERY_LEN = 200;
@@ -98,6 +98,8 @@ export function createAqiService(options = {}) {
           max: 5,
           idleTimeoutMillis: 10000,
           connectionTimeoutMillis: 10000,
+          // A Worker may not reuse a connection opened by an earlier request.
+          ...(onWorkers ? { maxUses: 1 } : {}),
         })
       );
       attachDatabasePool(pool);
