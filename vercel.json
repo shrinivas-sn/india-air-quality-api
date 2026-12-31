@@ -33,7 +33,7 @@
     },
     {
       "source": "/v1/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }, { "key": "CDN-Cache-Control", "value": "public, s-maxage=3600" }]
     },
     {
       "source": "/assets/(.*)",
