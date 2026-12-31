@@ -14,9 +14,9 @@
     }
   },
   "rewrites": [
-    { "source": "/health", "destination": "/api/index.js" },
-    { "source": "/v1", "destination": "/api/index.js" },
-    { "source": "/v1/(.*)", "destination": "/api/index.js" },
+    { "source": "/health", "destination": "https://india-air-quality-api.shrinu.workers.dev/health" },
+    { "source": "/v1", "destination": "https://india-air-quality-api.shrinu.workers.dev/v1" },
+    { "source": "/v1/(.*)", "destination": "https://india-air-quality-api.shrinu.workers.dev/v1/$1" },
     { "source": "/aqi-by-city", "destination": "/aqi-by-city/index.html" },
     { "source": "/docs", "destination": "/docs/index.html" },
     { "source": "/playground", "destination": "/playground/index.html" },
@@ -26,6 +26,7 @@
     { "source": "/guides/:slug", "destination": "/guides/:slug/index.html" }
   ],
   "headers": [
+    { "source": "/v1/(.*)", "headers": [{ "key": "x-vercel-enable-rewrite-caching", "value": "1" }] },
     {
       "source": "/health",
       "headers": [{ "key": "Cache-Control", "value": "no-store" }]
