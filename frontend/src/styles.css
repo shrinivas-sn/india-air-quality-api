@@ -604,3 +604,9 @@ h3 {
     grid-template-columns: 1fr;
   }
 }
+
+/* Tap targets of at least 24px on phones (WCAG 2.2). :where keeps utility classes in charge. */
+@media (max-width: 640px) {
+  :where(button, select, input:not([type='checkbox'], [type='radio'], [type='range']), nav a, header a) { min-height: 24px; }
+  :where(nav a, header a) { display: inline-flex; align-items: center; }
+}
